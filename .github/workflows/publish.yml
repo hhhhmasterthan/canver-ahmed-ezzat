@@ -27,5 +27,4 @@ jobs:
           mv canver.tmLanguage.json syntaxes/canver.tmLanguage.json
 
       - name: Publish extension
-        run: npx --yes @vscode/vsce@4.0.2 publish --oidc
-
+     run: npx --yes @vscode/vsce@4.1.1 publish --oidc
