@@ -1,7 +1,7 @@
 
 name: Publish Canver Extension
 
-on:
+'on':
   workflow_dispatch:
 
 jobs:
