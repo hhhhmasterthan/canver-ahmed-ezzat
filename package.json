@@ -1,0 +1,53 @@
+{
+  "name": "canver-ahmed-ezzat",
+  "displayName": "Canver Ahmed Ezzat",
+  "description": "Language support for Canver Ahmed Ezzat, including Arabic keywords and .main files.",
+  "version": "0.0.1",
+  "publisher": "youssefbsher-dev",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "canver",
+        "aliases": [
+          "Canver",
+          "canver"
+        ],
+        "extensions": [
+          ".main"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "canver",
+        "scopeName": "source.canver",
+        "path": "./syntaxes/canver.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "canver.runFile",
+        "title": "Canver: Run Current File"
+      },
+      {
+        "command": "canver.about",
+        "title": "Canver: About"
+      }
+    ]
+  },
+  "activationEvents": [
+    "onLanguage:canver"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "vscode:prepublish": "echo Preparing Canver extension"
+  },
+  "license": "MIT"
+}
